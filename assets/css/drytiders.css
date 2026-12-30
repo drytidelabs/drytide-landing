@@ -1,0 +1,18 @@
+.drytiders-hero h1 { font-size: clamp(4rem, 10vw, 9.2rem); }
+.drytiders-hero h1 em { color: var(--orange); }
+.drytiders-hero .eyebrow span, .drytiders-world .eyebrow span { background: var(--orange); }
+.drytiders-hero .dawley-button { background: var(--orange); }
+.drytiders-image { background: var(--orange); padding: clamp(24px, 5vw, 72px); }
+.drytiders-image figure { margin: 0; }
+.drytiders-image img { display: block; width: 100%; height: auto; }
+.drytiders-image figcaption { color: var(--ink); font: .65rem var(--font-mono); letter-spacing: .07em; margin-top: 14px; }
+.drytiders-releases { background: #e8e4dc; color: var(--ink); padding: clamp(72px, 10vw, 148px) 32px; }
+.drytiders-releases .eyebrow { color: #706d67; }
+.drytiders-releases .eyebrow span { background: var(--orange); }
+.release-grid { display: grid; gap: 24px; grid-template-columns: repeat(3, 1fr); margin-top: 40px; }
+.release-grid img { aspect-ratio: 1; display: block; object-fit: cover; width: 100%; }
+.release-grid article > a > span { display: block; font: .65rem var(--font-mono); letter-spacing: .05em; margin: 18px 0 12px; }
+.release-grid h3 { font-family: var(--font-display); font-size: clamp(1.6rem, 2.5vw, 2.7rem); letter-spacing: -.07em; line-height: .95; text-transform: uppercase; }
+.release-grid p { line-height: 1.45; max-width: 35ch; }
+.drytiders-world { background: var(--blue); }
+@media (max-width: 640px) { .drytiders-hero h1 { font-size: clamp(3.1rem, 12vw, 5rem); } .drytiders-releases { padding-left: 20px; padding-right: 20px; } .release-grid { grid-template-columns: 1fr; gap: 36px; } }
